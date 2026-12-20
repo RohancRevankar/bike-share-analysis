@@ -1,0 +1,4 @@
+trips.csv
+*.csv
+_MACOSX/
+.env
